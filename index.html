@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="КМУ_PRO — производство стремянок U-образных и шпилек для КМУ. Надёжные металлоконструкции под нагрузку. Самара.">
+
+<title>КМУ_PRO — производство стремянок и шпилек</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+
+:root{
+  --accent:#00eaff;
+  --bg:#05070a;
+  --card:#0c1116;
+}
+
+body{
+  margin:0;
+  font-family:'Exo 2',sans-serif;
+  background:var(--bg);
+  color:#fff;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:0 20px;
+}
+
+/* HEADER */
+
+.header{
+  padding:15px 0;
+  border-bottom:1px solid #111;
+}
+
+.header-grid{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo img{
+  height:40px;
+}
+
+.contacts-top{
+  font-size:14px;
+  text-align:right;
+}
+
+/* HERO */
+
+.hero{
+  padding:80px 0;
+  display:flex;
+  align-items:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.hero-text{
+  flex:1;
+}
+
+.hero h1{
+  font-size:42px;
+  margin-bottom:20px;
+}
+
+.hero span{
+  color:var(--accent);
+}
+
+.btn{
+  display:inline-block;
+  background:var(--accent);
+  color:#000;
+  padding:15px 30px;
+  font-weight:700;
+  text-decoration:none;
+  border-radius:6px;
+  margin-top:20px;
+}
+
+/* SECTION */
+
+.section{
+  padding:70px 0;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+/* CARDS */
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:var(--card);
+  padding:25px;
+  border-radius:10px;
+  transition:.3s;
+}
+
+.card:hover{
+  box-shadow:0 0 20px var(--accent);
+}
+
+/* GALLERY */
+
+.gallery img{
+  width:100%;
+  border-radius:10px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.gallery img:hover{
+  transform:scale(1.05);
+}
+
+/* VIEWER */
+
+#viewer{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.9);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  cursor:pointer;
+}
+
+#viewer img{
+  max-width:90%;
+  max-height:90%;
+}
+
+/* CONTACT */
+
+.contact-box{
+  background:var(--card);
+  padding:30px;
+  border-radius:10px;
+}
+
+.btn-contact{
+  display:block;
+  margin-top:10px;
+  padding:15px;
+  text-align:center;
+  text-decoration:none;
+  font-weight:700;
+  border-radius:6px;
+}
+
+.max{background:#00eaff;color:#000;}
+.vk{background:#0077ff;color:#fff;}
+
+/* MAP */
+
+.map{
+  width:100%;
+  height:350px;
+}
+
+/* FOOTER */
+
+footer{
+  padding:30px 0;
+  text-align:center;
+  color:#888;
+  font-size:14px;
+  border-top:1px solid #111;
+}
+
+/* FLOAT BUTTON */
+
+.float{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:var(--accent);
+  color:#000;
+  width:52px;
+  height:52px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  font-size:22px;
+  text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="header">
+<div class="container header-grid">
+
+<div class="logo">
+  <img src="images/logo.png" alt="Логотип КМУ_PRO" loading="lazy">
+  <b>КМУ_PRO</b>
+</div>
+
+<div class="contacts-top">
+  +7 (937) 071-92-05<br>
+  +7 (927) 602-23-33<br>
+  <a href="mailto:kmupro@mail.ru" style="color:#fff;">kmupro@mail.ru</a>
+</div>
+
+</div>
+</header>
+
+<section class="hero container">
+
+<div class="hero-text">
+  <h1>Производство <span>стремянок и шпилек</span> для КМУ</h1>
+  <p>Надёжные металлоконструкции под нагрузку</p>
+  <a href="#contact" class="btn">Связаться →</a>
+</div>
+
+<div style="flex:1;">
+  <img src="images/photo1.jpg" alt="Стремянки и шпильки КМУ_PRO" style="width:100%; border-radius:10px;" loading="lazy">
+</div>
+
+</section>
+
+<section class="section container">
+<h2>О нас</h2>
+
+<div class="grid">
+  <div class="card">5+ лет опыта</div>
+  <div class="card">5000+ заказов</div>
+  <div class="card">100% контроль</div>
+  <div class="card">Сталь 40Х</div>
+</div>
+</section>
+
+<section class="section container">
+<h2>Услуги</h2>
+
+<div class="grid">
+
+  <div class="card">
+    <h3>Стремянки U-образные</h3>
+    <p>Производство под КМУ любых размеров</p>
+  </div>
+
+  <div class="card">
+    <h3>Шпильки</h3>
+    <p>Высокопрочные изделия с термообработкой</p>
+  </div>
+
+  <div class="card">
+    <h3>Спецзаказы</h3>
+    <p>Изготовление по чертежам</p>
+  </div>
+
+</div>
+</section>
+
+<section class="section container">
+<h2>Реальные изделия</h2>
+
+<div class="grid gallery" id="gallery">
+  <img src="images/photo1.jpg" alt="Изделие КМУ_PRO 1" loading="lazy">
+  <img src="images/photo2.jpg" alt="Изделие КМУ_PRO 2" loading="lazy">
+  <img src="images/photo3.jpg" alt="Изделие КМУ_PRO 3" loading="lazy">
+  <img src="images/photo4.jpg" alt="Изделие КМУ_PRO 4" loading="lazy">
+</div>
+</section>
+
+<section class="section container" id="contact">
+
+<div class="grid">
+
+  <div class="contact-box">
+    <h3>Контакты</h3>
+    <p>г. Самара</p>
+    <p>+7 (937) 071-92-05</p>
+    <p>+7 (927) 602-23-33</p>
+    <p><a href="mailto:kmupro@mail.ru" style="color:#fff;">kmupro@mail.ru</a></p>
+  </div>
+
+  <div class="contact-box">
+    <h3>Быстрый заказ</h3>
+    <a href="https://vk.ru/zhelezyka63" class="btn-contact vk" target="_blank" rel="noopener noreferrer">Написать ВК</a>
+    <a href="https://max.ru/join/y3Jfd5MWYqo5xO6D6GSj7tQQ1BB5l73kZoZyyTHzi9I" class="btn-contact max" target="_blank" rel="noopener noreferrer">Написать MAX</a>
+  </div>
+
+</div>
+
+</section>
+
+<div class="map">
+  <iframe
+    src="https://yandex.ru/map-widget/v1/?ll=50.115858%2C53.175841&z=16"
+    width="100%"
+    height="100%"
+    frameborder="0"
+    title="Карта — КМУ_PRO, Самара"
+    loading="lazy"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<footer>
+  © 2026 КМУ_PRO | Самара | ИНН 636700673400
+</footer>
+
+<a href="https://vk.ru/zhelezyka63" class="float" target="_blank" rel="noopener noreferrer" aria-label="Написать нам ВКонтакте">
+  <i class="fab fa-vk"></i>
+</a>
+
+<div id="viewer" role="dialog" aria-modal="true" aria-label="Просмотр фото">
+  <img id="viewer-img" alt="Увеличенное фото изделия">
+</div>
+
+<script>
+  // Галерея — открытие просмотра
+  const gallery = document.getElementById('gallery');
+  const viewer = document.getElementById('viewer');
+  const viewerImg = document.getElementById('viewer-img');
+
+  gallery.addEventListener('click', function(e) {
+    if (e.target.tagName === 'IMG') {
+      viewerImg.src = e.target.src;
+      viewer.style.display = 'flex';
+    }
+  });
+
+  // Закрытие просмотра
+  viewer.addEventListener('click', function() {
+    viewer.style.display = 'none';
+  });
+
+  // Закрытие по клавише Escape
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      viewer.style.display = 'none';
+    }
+  });
+</script>
+
+</body>
+</html>
